@@ -13,7 +13,7 @@
 <!-- Brief Description -->
 
 - 📚 I'm a **Computer Science Engineering (Data Science) graduate** (2024) from [D.J. Sanghvi College of Engineering.](https://www.djsce.ac.in/)
-- 🌱 Throughout my course, I've learnt about Machine Learning, Artificial Intelligence, Social Network Analysis, Front-End Web Development and Data Structures-Algorithms.
+- 🌱 Throughout my course, I've learnt about Machine Learning, Artificial Intelligence, NLP, Social Network Analysis, Front-End Web Development and Data Structures-Algorithms.
 
 <!-- Contact -->
 <!-- Contact -->
